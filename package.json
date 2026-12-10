@@ -1,6 +1,6 @@
 {
   "name": "@qevane/sdk",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "exports": "./src/index.js",
@@ -9,8 +9,8 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@qevane/protocol": "git+https://github.com/tryqevanedevs/Qevane-protocol.git#80c28222f355da2f4a356234fc8fd57a9a61698b",
-    "@qevane/verifier": "git+https://github.com/tryqevanedevs/Qevane-verifier.git#de5adf68a7d8b4819ab1457f229596bb0bbceb64"
+    "@qevane/protocol": "git+https://github.com/tryqevanedevs/Qevane-protocol.git#4e858a9ac57a1a43b96469229c0ceb03d2c7fd48",
+    "@qevane/verifier": "git+https://github.com/tryqevanedevs/Qevane-verifier.git#764cc184b8519929bcc1974a5fee408b072a2985"
   },
   "engines": {
     "node": ">=20"
