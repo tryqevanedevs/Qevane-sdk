@@ -1,0 +1,18 @@
+{
+  "name": "@qevane/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@qevane/protocol": "git+https://github.com/tryqevanedevs/Qevane-protocol.git#80c28222f355da2f4a356234fc8fd57a9a61698b",
+    "@qevane/verifier": "git+https://github.com/tryqevanedevs/Qevane-verifier.git#de5adf68a7d8b4819ab1457f229596bb0bbceb64"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
