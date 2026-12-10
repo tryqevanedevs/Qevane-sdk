@@ -23,4 +23,6 @@ Install dependencies with `npm install --ignore-scripts` and run `npm test`. Pro
 
 Content integrity only; no production deployment or authenticated chain proof.
 
-Official project domain: [qevane.com](https://qevane.com) (hosting configuration pending).
+Official project domain: [qevane.com](https://qevane.com).
+
+[Developer portal source](https://github.com/tryqevanedevs/Qevane-docs) · Intended hostname: `docs.qevane.com` (activation pending).
